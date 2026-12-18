@@ -28,3 +28,36 @@ I progressi vengono salvati solo nel browser del dispositivo. Non serve un accou
 ## Uso etico
 
 Il simulatore serve solo per studio e formazione. Gli strumenti mostrati vanno usati esclusivamente su dispositivi e reti proprie o con autorizzazione esplicita. Nessuna attività reale viene eseguita.
+
+---
+
+# Kali NetHunter Simulator by Dracker
+
+A free educational simulator to learn the **Kali NetHunter** interface and basic mobile and Wi-Fi security concepts in a safe way.
+No real commands are executed: everything runs in a simulated environment for study and practice only.
+
+## ▶️ Start the simulator
+
+👉 **[CLICK HERE TO START THE SIMULATOR](https://ingannicus.github.io/simulatore-kali-nethunter-by-dracker/)**
+
+The course runs directly in your browser. Nothing to install.
+
+## What is inside
+
+- **4 modules, 18 guided missions** with step-by-step instructions.
+- A simulated phone with a menu and screens inspired by Kali NetHunter.
+- Simple explanations for every mission and a "Show me where to click" hint.
+- **Final quiz** and a **completion certificate** you can download as PDF or PNG.
+- A unique **SHA-256** verification code, calculated from your first name, last name and date of birth.
+
+## How it works
+
+1. Open the link and fill in the registration form (first name, last name, date of birth).
+2. Follow the missions in order: each module unlocks when you complete the previous one.
+3. Complete all 18 missions to unlock and download your certificate.
+
+Your progress is saved only in your browser. No account is needed and no data is sent to a server.
+
+## Ethical use
+
+This simulator is only for study and training. Use these tools only on devices and networks you own or have explicit permission to test. No real activity is performed.
